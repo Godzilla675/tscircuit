@@ -1,11 +1,6 @@
-diff --git a/node_modules/@tscircuit/checks/.bun-tag-31a524fb85339a4b b/.bun-tag-31a524fb85339a4b
-new file mode 100644
-index 0000000000000000000000000000000000000000..e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
-diff --git a/dist/index.js b/dist/index.js
-index 8f36045f50a49261c8e1e93adb08bd62ae258efd..a5eff8fd62920364255eef0960f9a903a0d04811 100644
---- a/dist/index.js
-+++ b/dist/index.js
-@@ -664,11 +664,16 @@ function checkEachPcbTraceNonOverlapping(circuitJson, {
+--- clean_index.js	2026-02-27 02:01:18.497660177 +0000
++++ node_modules/@tscircuit/checks/dist/index.js	2026-02-27 02:02:01.613659692 +0000
+@@ -704,11 +704,16 @@
            { x: segmentB.x2, y: segmentB.y2 }
          ) - segmentA.thickness / 2 - segmentB.thickness / 2;
          if (gap2 > DEFAULT_TRACE_MARGIN - EPSILON) continue;

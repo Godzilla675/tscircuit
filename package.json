@@ -52,7 +52,7 @@
     "@rollup/plugin-typescript": "^12.3.0",
     "@tscircuit/alphabet": "0.0.18",
     "@tscircuit/capacity-autorouter": "^0.0.287",
-    "@tscircuit/checks": "^0.0.91",
+    "@tscircuit/checks": "0.0.91",
     "@tscircuit/circuit-json-flex": "^0.0.3",
     "@tscircuit/circuit-json-util": "^0.0.77",
     "@tscircuit/cli": "^0.1.988",
@@ -110,6 +110,6 @@
     "zod": "^3.25.67"
   },
   "patchedDependencies": {
-    "@tscircuit/checks@0.0.90": "patches/@tscircuit%2Fchecks@0.0.90.patch"
+    "@tscircuit/checks@0.0.91": "patches/@tscircuit%2Fchecks@0.0.91.patch"
   }
 }
